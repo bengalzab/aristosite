@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-19T18:32:32.716847+00:00",
-    "latest_calculated_at_utc": "2026-12-19T18:32:32.689141+00:00",
+    "generated_at_utc": "2026-12-19T18:36:23.403389+00:00",
+    "latest_calculated_at_utc": "2026-12-19T18:36:23.369861+00:00",
     "benchmark": "^SP500EW",
     "periods": 12,
     "multiplier": 10.0,
@@ -162,8 +162,8 @@
         "Close": 666.91,
         "Benchmark Close": 7437.41,
         "Ratio": 0.08966965650676781,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-10",
@@ -171,8 +171,8 @@
         "Close": 686.39,
         "Benchmark Close": 7624.71,
         "Ratio": 0.09002178443508015,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-10",
@@ -180,8 +180,8 @@
         "Close": 682.82,
         "Benchmark Close": 7693.41,
         "Ratio": 0.0887538815687712,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-10",
@@ -189,8 +189,8 @@
         "Close": 674.74,
         "Benchmark Close": 7613.05,
         "Ratio": 0.08862939295026304,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-10",
@@ -198,8 +198,8 @@
         "Close": 686.63,
         "Benchmark Close": 7744.73,
         "Ratio": 0.08865770659532353,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-10",
@@ -207,8 +207,8 @@
         "Close": 687.34,
         "Benchmark Close": 7763.92,
         "Ratio": 0.0885300209172686,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-10",
@@ -216,8 +216,8 @@
         "Close": 786.14,
         "Benchmark Close": 8018.21,
         "Ratio": 0.09804432660157317,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-10",
@@ -225,8 +225,8 @@
         "Close": 855.1,
         "Benchmark Close": 8290.64,
         "Ratio": 0.10314040894309728,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-10",
@@ -234,8 +234,8 @@
         "Close": 943.3,
         "Benchmark Close": 7778.54,
         "Ratio": 0.12126954415610126,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-10",
@@ -243,8 +243,8 @@
         "Close": 910.23,
         "Benchmark Close": 8235.49,
         "Ratio": 0.1105252996482298,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-10",
@@ -252,8 +252,8 @@
         "Close": 854.93,
         "Benchmark Close": 8442.4,
         "Ratio": 0.10126622761300104,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-10",
@@ -326,8 +326,8 @@
         "Close": 553.28,
         "Benchmark Close": 7437.41,
         "Ratio": 0.07439148843481803,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-15",
@@ -335,8 +335,8 @@
         "Close": 584.18,
         "Benchmark Close": 7624.71,
         "Ratio": 0.07661668443783436,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-15",
@@ -344,8 +344,8 @@
         "Close": 570.71,
         "Benchmark Close": 7693.41,
         "Ratio": 0.07418166976672244,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-15",
@@ -353,8 +353,8 @@
         "Close": 541.6,
         "Benchmark Close": 7613.05,
         "Ratio": 0.07114100130696632,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-15",
@@ -362,8 +362,8 @@
         "Close": 563.1,
         "Benchmark Close": 7744.73,
         "Ratio": 0.07270750561995061,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-15",
@@ -371,8 +371,8 @@
         "Close": 574.41,
         "Benchmark Close": 7763.92,
         "Ratio": 0.0739845335861266,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-15",
@@ -380,8 +380,8 @@
         "Close": 624.06,
         "Benchmark Close": 8018.21,
         "Ratio": 0.07783033869155334,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-15",
@@ -389,8 +389,8 @@
         "Close": 675.69,
         "Benchmark Close": 8290.64,
         "Ratio": 0.08150034255497768,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-15",
@@ -398,8 +398,8 @@
         "Close": 627.82,
         "Benchmark Close": 7778.54,
         "Ratio": 0.08071180452887046,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-15",
@@ -407,8 +407,8 @@
         "Close": 644.42,
         "Benchmark Close": 8235.49,
         "Ratio": 0.07824913878834168,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-15",
@@ -416,8 +416,8 @@
         "Close": 638.95,
         "Benchmark Close": 8442.4,
         "Ratio": 0.07568345494172274,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-15",
@@ -490,8 +490,8 @@
         "Close": 1285.95,
         "Benchmark Close": 7437.41,
         "Ratio": 0.17290293260691558,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-20",
@@ -499,8 +499,8 @@
         "Close": 1284.04,
         "Benchmark Close": 7624.71,
         "Ratio": 0.16840509343961935,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-20",
@@ -508,8 +508,8 @@
         "Close": 1306.11,
         "Benchmark Close": 7693.41,
         "Ratio": 0.16976997196301769,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-20",
@@ -517,8 +517,8 @@
         "Close": 1311.71,
         "Benchmark Close": 7613.05,
         "Ratio": 0.17229756799180354,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-20",
@@ -526,8 +526,8 @@
         "Close": 1298.52,
         "Benchmark Close": 7744.73,
         "Ratio": 0.16766497992828672,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-20",
@@ -535,8 +535,8 @@
         "Close": 1313.14,
         "Benchmark Close": 7763.92,
         "Ratio": 0.1691336335253326,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-20",
@@ -544,8 +544,8 @@
         "Close": 1400.05,
         "Benchmark Close": 8018.21,
         "Ratio": 0.1746087967264514,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-20",
@@ -553,8 +553,8 @@
         "Close": 1497.59,
         "Benchmark Close": 8290.64,
         "Ratio": 0.1806362355620314,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-20",
@@ -562,8 +562,8 @@
         "Close": 1369.67,
         "Benchmark Close": 7778.54,
         "Ratio": 0.17608317242053137,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-20",
@@ -571,8 +571,8 @@
         "Close": 1477.85,
         "Benchmark Close": 8235.49,
         "Ratio": 0.1794489459643567,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-20",
@@ -580,8 +580,8 @@
         "Close": 1463.53,
         "Benchmark Close": 8442.4,
         "Ratio": 0.1733547332512082,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-20",
@@ -654,8 +654,8 @@
         "Close": 1799.72,
         "Benchmark Close": 7437.41,
         "Ratio": 0.24198208785047484,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-25",
@@ -663,8 +663,8 @@
         "Close": 1860.03,
         "Benchmark Close": 7624.71,
         "Ratio": 0.24394763866429017,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-25",
@@ -672,8 +672,8 @@
         "Close": 1917.97,
         "Benchmark Close": 7693.41,
         "Ratio": 0.24930037525622578,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-25",
@@ -681,8 +681,8 @@
         "Close": 1963.14,
         "Benchmark Close": 7613.05,
         "Ratio": 0.25786511319379224,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-25",
@@ -690,8 +690,8 @@
         "Close": 1915.26,
         "Benchmark Close": 7744.73,
         "Ratio": 0.24729848555081974,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-25",
@@ -699,8 +699,8 @@
         "Close": 1928.43,
         "Benchmark Close": 7763.92,
         "Ratio": 0.24838354851672867,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-25",
@@ -708,8 +708,8 @@
         "Close": 1961.14,
         "Benchmark Close": 8018.21,
         "Ratio": 0.24458576166002138,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-25",
@@ -717,8 +717,8 @@
         "Close": 1854.79,
         "Benchmark Close": 8290.64,
         "Ratio": 0.2237209672594637,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-25",
@@ -726,8 +726,8 @@
         "Close": 1748.22,
         "Benchmark Close": 7778.54,
         "Ratio": 0.22474911744363338,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-25",
@@ -735,8 +735,8 @@
         "Close": 1953.03,
         "Benchmark Close": 8235.49,
         "Ratio": 0.23714800212252093,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-25",
@@ -744,8 +744,8 @@
         "Close": 2002.94,
         "Benchmark Close": 8442.4,
         "Ratio": 0.2372477020752393,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-25",
@@ -818,8 +818,8 @@
         "Close": 874.57,
         "Benchmark Close": 7437.41,
         "Ratio": 0.11759066664336107,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-30",
@@ -827,8 +827,8 @@
         "Close": 887.23,
         "Benchmark Close": 7624.71,
         "Ratio": 0.11636245837546609,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-30",
@@ -836,8 +836,8 @@
         "Close": 871.1,
         "Benchmark Close": 7693.41,
         "Ratio": 0.11322677460319937,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-30",
@@ -845,8 +845,8 @@
         "Close": 848.7,
         "Benchmark Close": 7613.05,
         "Ratio": 0.11147963037153309,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-30",
@@ -854,8 +854,8 @@
         "Close": 882.17,
         "Benchmark Close": 7744.73,
         "Ratio": 0.11390584307006184,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-30",
@@ -863,8 +863,8 @@
         "Close": 864.89,
         "Benchmark Close": 7763.92,
         "Ratio": 0.11139862337582046,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-30",
@@ -872,8 +872,8 @@
         "Close": 929.89,
         "Benchmark Close": 8018.21,
         "Ratio": 0.11597226812468119,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-30",
@@ -881,8 +881,8 @@
         "Close": 1003.08,
         "Benchmark Close": 8290.64,
         "Ratio": 0.12098945316646244,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-30",
@@ -890,8 +890,8 @@
         "Close": 925.56,
         "Benchmark Close": 7778.54,
         "Ratio": 0.11898891051534091,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-30",
@@ -899,8 +899,8 @@
         "Close": 952.85,
         "Benchmark Close": 8235.49,
         "Ratio": 0.11570046226757608,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-30",
@@ -908,8 +908,8 @@
         "Close": 921.47,
         "Benchmark Close": 8442.4,
         "Ratio": 0.10914787264285038,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-30",
@@ -982,8 +982,8 @@
         "Close": 1518.42,
         "Benchmark Close": 7437.41,
         "Ratio": 0.2041597814292879,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-35",
@@ -991,8 +991,8 @@
         "Close": 1598.13,
         "Benchmark Close": 7624.71,
         "Ratio": 0.209598791298292,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-35",
@@ -1000,8 +1000,8 @@
         "Close": 1623.95,
         "Benchmark Close": 7693.41,
         "Ratio": 0.21108325177002138,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-35",
@@ -1009,8 +1009,8 @@
         "Close": 1680.03,
         "Benchmark Close": 7613.05,
         "Ratio": 0.22067765218933277,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-35",
@@ -1018,8 +1018,8 @@
         "Close": 1833.52,
         "Benchmark Close": 7744.73,
         "Ratio": 0.23674421187052358,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-35",
@@ -1027,8 +1027,8 @@
         "Close": 1805.89,
         "Benchmark Close": 7763.92,
         "Ratio": 0.23260028439242034,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-35",
@@ -1036,8 +1036,8 @@
         "Close": 1802.62,
         "Benchmark Close": 8018.21,
         "Ratio": 0.2248157631191999,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-35",
@@ -1045,8 +1045,8 @@
         "Close": 1864.3,
         "Benchmark Close": 8290.64,
         "Ratio": 0.2248680439628304,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-35",
@@ -1054,8 +1054,8 @@
         "Close": 1710.39,
         "Benchmark Close": 7778.54,
         "Ratio": 0.21988573691206834,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-35",
@@ -1063,8 +1063,8 @@
         "Close": 1700.55,
         "Benchmark Close": 8235.49,
         "Ratio": 0.2064904456201149,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-35",
@@ -1072,8 +1072,8 @@
         "Close": 1739.78,
         "Benchmark Close": 8442.4,
         "Ratio": 0.20607647114564578,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-35",
@@ -1146,8 +1146,8 @@
         "Close": 870.57,
         "Benchmark Close": 7437.41,
         "Ratio": 0.11705284500921692,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-40",
@@ -1155,8 +1155,8 @@
         "Close": 896.53,
         "Benchmark Close": 7624.71,
         "Ratio": 0.11758217689590816,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-40",
@@ -1164,8 +1164,8 @@
         "Close": 896.86,
         "Benchmark Close": 7693.41,
         "Ratio": 0.11657509478891676,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-40",
@@ -1173,8 +1173,8 @@
         "Close": 870.44,
         "Benchmark Close": 7613.05,
         "Ratio": 0.11433525328219309,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-40",
@@ -1182,8 +1182,8 @@
         "Close": 885.58,
         "Benchmark Close": 7744.73,
         "Ratio": 0.11434614247365629,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-40",
@@ -1191,8 +1191,8 @@
         "Close": 911.6,
         "Benchmark Close": 7763.92,
         "Ratio": 0.11741491411554988,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-40",
@@ -1200,8 +1200,8 @@
         "Close": 887.83,
         "Benchmark Close": 8018.21,
         "Ratio": 0.11072670833016347,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-40",
@@ -1209,8 +1209,8 @@
         "Close": 853.79,
         "Benchmark Close": 8290.64,
         "Ratio": 0.1029823994287534,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-40",
@@ -1218,8 +1218,8 @@
         "Close": 822.22,
         "Benchmark Close": 7778.54,
         "Ratio": 0.10570364104317777,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-40",
@@ -1227,8 +1227,8 @@
         "Close": 866.9,
         "Benchmark Close": 8235.49,
         "Ratio": 0.10526392479378884,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-40",
@@ -1236,8 +1236,8 @@
         "Close": 856.67,
         "Benchmark Close": 8442.4,
         "Ratio": 0.10147233014308728,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-40",
@@ -1310,8 +1310,8 @@
         "Close": 5220.69,
         "Benchmark Close": 7437.41,
         "Ratio": 0.7019500067899981,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-45",
@@ -1319,8 +1319,8 @@
         "Close": 5234.57,
         "Benchmark Close": 7624.71,
         "Ratio": 0.68652709414522,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-45",
@@ -1328,8 +1328,8 @@
         "Close": 5612.0,
         "Benchmark Close": 7693.41,
         "Ratio": 0.7294554690312879,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-45",
@@ -1337,8 +1337,8 @@
         "Close": 5960.13,
         "Benchmark Close": 7613.05,
         "Ratio": 0.7828833384780082,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-45",
@@ -1346,8 +1346,8 @@
         "Close": 5700.38,
         "Benchmark Close": 7744.73,
         "Ratio": 0.736033405941847,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-45",
@@ -1355,8 +1355,8 @@
         "Close": 5684.0,
         "Benchmark Close": 7763.92,
         "Ratio": 0.7321044008696638,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-45",
@@ -1364,8 +1364,8 @@
         "Close": 5587.88,
         "Benchmark Close": 8018.21,
         "Ratio": 0.6968986843697035,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-45",
@@ -1373,8 +1373,8 @@
         "Close": 5365.45,
         "Benchmark Close": 8290.64,
         "Ratio": 0.6471695791880965,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-45",
@@ -1382,8 +1382,8 @@
         "Close": 5158.06,
         "Benchmark Close": 7778.54,
         "Ratio": 0.6631141576696913,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-45",
@@ -1391,8 +1391,8 @@
         "Close": 6057.71,
         "Benchmark Close": 8235.49,
         "Ratio": 0.7355615755710954,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-45",
@@ -1400,8 +1400,8 @@
         "Close": 7021.77,
         "Benchmark Close": 8442.4,
         "Ratio": 0.831726760162987,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-45",
@@ -1474,8 +1474,8 @@
         "Close": 386.65,
         "Benchmark Close": 7437.41,
         "Ratio": 0.051987183710458344,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-50",
@@ -1483,8 +1483,8 @@
         "Close": 400.45,
         "Benchmark Close": 7624.71,
         "Ratio": 0.05252003027000371,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-50",
@@ -1492,8 +1492,8 @@
         "Close": 422.6,
         "Benchmark Close": 7693.41,
         "Ratio": 0.05493012851258415,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-50",
@@ -1501,8 +1501,8 @@
         "Close": 429.97,
         "Benchmark Close": 7613.05,
         "Ratio": 0.056478021292386105,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-50",
@@ -1510,8 +1510,8 @@
         "Close": 457.25,
         "Benchmark Close": 7744.73,
         "Ratio": 0.05904014730016412,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-50",
@@ -1519,8 +1519,8 @@
         "Close": 452.39,
         "Benchmark Close": 7763.92,
         "Ratio": 0.05826824593761914,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-50",
@@ -1528,8 +1528,8 @@
         "Close": 478.15,
         "Benchmark Close": 8018.21,
         "Ratio": 0.05963301036016767,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-50",
@@ -1537,8 +1537,8 @@
         "Close": 453.56,
         "Benchmark Close": 8290.64,
         "Ratio": 0.054707477347949014,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-50",
@@ -1546,8 +1546,8 @@
         "Close": 420.28,
         "Benchmark Close": 7778.54,
         "Ratio": 0.05403070499091089,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-50",
@@ -1555,8 +1555,8 @@
         "Close": 497.72,
         "Benchmark Close": 8235.49,
         "Ratio": 0.06043599105821269,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-50",
@@ -1564,8 +1564,8 @@
         "Close": 493.15,
         "Benchmark Close": 8442.4,
         "Ratio": 0.05841348431725576,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-50",
@@ -1638,8 +1638,8 @@
         "Close": 435.08,
         "Benchmark Close": 7437.41,
         "Ratio": 0.05849885914585857,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-55",
@@ -1647,8 +1647,8 @@
         "Close": 426.24,
         "Benchmark Close": 7624.71,
         "Ratio": 0.05590245399497161,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-55",
@@ -1656,8 +1656,8 @@
         "Close": 443.18,
         "Benchmark Close": 7693.41,
         "Ratio": 0.05760514518269532,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-55",
@@ -1665,8 +1665,8 @@
         "Close": 452.13,
         "Benchmark Close": 7613.05,
         "Ratio": 0.059388812630942915,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-55",
@@ -1674,8 +1674,8 @@
         "Close": 458.15,
         "Benchmark Close": 7744.73,
         "Ratio": 0.05915635535389872,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-55",
@@ -1683,8 +1683,8 @@
         "Close": 433.81,
         "Benchmark Close": 7763.92,
         "Ratio": 0.05587512493688755,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-55",
@@ -1692,8 +1692,8 @@
         "Close": 439.54,
         "Benchmark Close": 8018.21,
         "Ratio": 0.054817721162204534,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-55",
@@ -1701,8 +1701,8 @@
         "Close": 482.91,
         "Benchmark Close": 8290.64,
         "Ratio": 0.058247614176951366,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-55",
@@ -1710,8 +1710,8 @@
         "Close": 466.42,
         "Benchmark Close": 7778.54,
         "Ratio": 0.0599624093981647,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-55",
@@ -1719,8 +1719,8 @@
         "Close": 475.96,
         "Benchmark Close": 8235.49,
         "Ratio": 0.05779376819108517,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-55",
@@ -1728,8 +1728,8 @@
         "Close": 449.71,
         "Benchmark Close": 8442.4,
         "Ratio": 0.05326802804889605,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-55",
@@ -1802,8 +1802,8 @@
         "Close": 259.89,
         "Benchmark Close": 7437.41,
         "Ratio": 0.034943616124430414,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-60",
@@ -1811,8 +1811,8 @@
         "Close": 265.17,
         "Benchmark Close": 7624.71,
         "Ratio": 0.03477771613608911,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-60",
@@ -1820,8 +1820,8 @@
         "Close": 264.79,
         "Benchmark Close": 7693.41,
         "Ratio": 0.03441776793385508,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-60",
@@ -1829,8 +1829,8 @@
         "Close": 257.6,
         "Benchmark Close": 7613.05,
         "Ratio": 0.03383663577672549,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-60",
@@ -1838,8 +1838,8 @@
         "Close": 262.34,
         "Benchmark Close": 7744.73,
         "Ratio": 0.03387335646304003,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-60",
@@ -1847,8 +1847,8 @@
         "Close": 255.03,
         "Benchmark Close": 7763.92,
         "Ratio": 0.0328480973528836,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-60",
@@ -1856,8 +1856,8 @@
         "Close": 262.03,
         "Benchmark Close": 8018.21,
         "Ratio": 0.032679363598608666,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-60",
@@ -1865,8 +1865,8 @@
         "Close": 278.35,
         "Benchmark Close": 8290.64,
         "Ratio": 0.03357400634932889,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-60",
@@ -1874,8 +1874,8 @@
         "Close": 259.98,
         "Benchmark Close": 7778.54,
         "Ratio": 0.03342272457299185,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-60",
@@ -1883,8 +1883,8 @@
         "Close": 282.37,
         "Benchmark Close": 8235.49,
         "Ratio": 0.03428697017420943,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-60",
@@ -1892,8 +1892,8 @@
         "Close": 279.06,
         "Benchmark Close": 8442.4,
         "Ratio": 0.03305458163555387,
-        "Ratio MA": NaN,
-        "Mansfield RSC": NaN
+        "Ratio MA": null,
+        "Mansfield RSC": null
       },
       {
         "Ticker": "^SP500-60",
@@ -1967,8 +1967,8 @@
       "Close": 666.91,
       "Benchmark Close": 7437.41,
       "Ratio": 0.08966965650676781,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-10",
@@ -1976,8 +1976,8 @@
       "Close": 686.39,
       "Benchmark Close": 7624.71,
       "Ratio": 0.09002178443508015,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-10",
@@ -1985,8 +1985,8 @@
       "Close": 682.82,
       "Benchmark Close": 7693.41,
       "Ratio": 0.0887538815687712,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-10",
@@ -1994,8 +1994,8 @@
       "Close": 674.74,
       "Benchmark Close": 7613.05,
       "Ratio": 0.08862939295026304,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-10",
@@ -2003,8 +2003,8 @@
       "Close": 686.63,
       "Benchmark Close": 7744.73,
       "Ratio": 0.08865770659532353,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-10",
@@ -2012,8 +2012,8 @@
       "Close": 687.34,
       "Benchmark Close": 7763.92,
       "Ratio": 0.0885300209172686,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-10",
@@ -2021,8 +2021,8 @@
       "Close": 786.14,
       "Benchmark Close": 8018.21,
       "Ratio": 0.09804432660157317,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-10",
@@ -2030,8 +2030,8 @@
       "Close": 855.1,
       "Benchmark Close": 8290.64,
       "Ratio": 0.10314040894309728,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-10",
@@ -2039,8 +2039,8 @@
       "Close": 943.3,
       "Benchmark Close": 7778.54,
       "Ratio": 0.12126954415610126,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-10",
@@ -2048,8 +2048,8 @@
       "Close": 910.23,
       "Benchmark Close": 8235.49,
       "Ratio": 0.1105252996482298,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-10",
@@ -2057,8 +2057,8 @@
       "Close": 854.93,
       "Benchmark Close": 8442.4,
       "Ratio": 0.10126622761300104,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-10",
@@ -2129,8 +2129,8 @@
       "Close": 553.28,
       "Benchmark Close": 7437.41,
       "Ratio": 0.07439148843481803,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-15",
@@ -2138,8 +2138,8 @@
       "Close": 584.18,
       "Benchmark Close": 7624.71,
       "Ratio": 0.07661668443783436,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-15",
@@ -2147,8 +2147,8 @@
       "Close": 570.71,
       "Benchmark Close": 7693.41,
       "Ratio": 0.07418166976672244,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-15",
@@ -2156,8 +2156,8 @@
       "Close": 541.6,
       "Benchmark Close": 7613.05,
       "Ratio": 0.07114100130696632,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-15",
@@ -2165,8 +2165,8 @@
       "Close": 563.1,
       "Benchmark Close": 7744.73,
       "Ratio": 0.07270750561995061,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-15",
@@ -2174,8 +2174,8 @@
       "Close": 574.41,
       "Benchmark Close": 7763.92,
       "Ratio": 0.0739845335861266,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-15",
@@ -2183,8 +2183,8 @@
       "Close": 624.06,
       "Benchmark Close": 8018.21,
       "Ratio": 0.07783033869155334,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-15",
@@ -2192,8 +2192,8 @@
       "Close": 675.69,
       "Benchmark Close": 8290.64,
       "Ratio": 0.08150034255497768,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-15",
@@ -2201,8 +2201,8 @@
       "Close": 627.82,
       "Benchmark Close": 7778.54,
       "Ratio": 0.08071180452887046,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-15",
@@ -2210,8 +2210,8 @@
       "Close": 644.42,
       "Benchmark Close": 8235.49,
       "Ratio": 0.07824913878834168,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-15",
@@ -2219,8 +2219,8 @@
       "Close": 638.95,
       "Benchmark Close": 8442.4,
       "Ratio": 0.07568345494172274,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-15",
@@ -2291,8 +2291,8 @@
       "Close": 1285.95,
       "Benchmark Close": 7437.41,
       "Ratio": 0.17290293260691558,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-20",
@@ -2300,8 +2300,8 @@
       "Close": 1284.04,
       "Benchmark Close": 7624.71,
       "Ratio": 0.16840509343961935,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-20",
@@ -2309,8 +2309,8 @@
       "Close": 1306.11,
       "Benchmark Close": 7693.41,
       "Ratio": 0.16976997196301769,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-20",
@@ -2318,8 +2318,8 @@
       "Close": 1311.71,
       "Benchmark Close": 7613.05,
       "Ratio": 0.17229756799180354,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-20",
@@ -2327,8 +2327,8 @@
       "Close": 1298.52,
       "Benchmark Close": 7744.73,
       "Ratio": 0.16766497992828672,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-20",
@@ -2336,8 +2336,8 @@
       "Close": 1313.14,
       "Benchmark Close": 7763.92,
       "Ratio": 0.1691336335253326,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-20",
@@ -2345,8 +2345,8 @@
       "Close": 1400.05,
       "Benchmark Close": 8018.21,
       "Ratio": 0.1746087967264514,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-20",
@@ -2354,8 +2354,8 @@
       "Close": 1497.59,
       "Benchmark Close": 8290.64,
       "Ratio": 0.1806362355620314,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-20",
@@ -2363,8 +2363,8 @@
       "Close": 1369.67,
       "Benchmark Close": 7778.54,
       "Ratio": 0.17608317242053137,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-20",
@@ -2372,8 +2372,8 @@
       "Close": 1477.85,
       "Benchmark Close": 8235.49,
       "Ratio": 0.1794489459643567,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-20",
@@ -2381,8 +2381,8 @@
       "Close": 1463.53,
       "Benchmark Close": 8442.4,
       "Ratio": 0.1733547332512082,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-20",
@@ -2453,8 +2453,8 @@
       "Close": 1799.72,
       "Benchmark Close": 7437.41,
       "Ratio": 0.24198208785047484,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-25",
@@ -2462,8 +2462,8 @@
       "Close": 1860.03,
       "Benchmark Close": 7624.71,
       "Ratio": 0.24394763866429017,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-25",
@@ -2471,8 +2471,8 @@
       "Close": 1917.97,
       "Benchmark Close": 7693.41,
       "Ratio": 0.24930037525622578,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-25",
@@ -2480,8 +2480,8 @@
       "Close": 1963.14,
       "Benchmark Close": 7613.05,
       "Ratio": 0.25786511319379224,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-25",
@@ -2489,8 +2489,8 @@
       "Close": 1915.26,
       "Benchmark Close": 7744.73,
       "Ratio": 0.24729848555081974,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-25",
@@ -2498,8 +2498,8 @@
       "Close": 1928.43,
       "Benchmark Close": 7763.92,
       "Ratio": 0.24838354851672867,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-25",
@@ -2507,8 +2507,8 @@
       "Close": 1961.14,
       "Benchmark Close": 8018.21,
       "Ratio": 0.24458576166002138,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-25",
@@ -2516,8 +2516,8 @@
       "Close": 1854.79,
       "Benchmark Close": 8290.64,
       "Ratio": 0.2237209672594637,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-25",
@@ -2525,8 +2525,8 @@
       "Close": 1748.22,
       "Benchmark Close": 7778.54,
       "Ratio": 0.22474911744363338,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-25",
@@ -2534,8 +2534,8 @@
       "Close": 1953.03,
       "Benchmark Close": 8235.49,
       "Ratio": 0.23714800212252093,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-25",
@@ -2543,8 +2543,8 @@
       "Close": 2002.94,
       "Benchmark Close": 8442.4,
       "Ratio": 0.2372477020752393,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-25",
@@ -2615,8 +2615,8 @@
       "Close": 874.57,
       "Benchmark Close": 7437.41,
       "Ratio": 0.11759066664336107,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-30",
@@ -2624,8 +2624,8 @@
       "Close": 887.23,
       "Benchmark Close": 7624.71,
       "Ratio": 0.11636245837546609,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-30",
@@ -2633,8 +2633,8 @@
       "Close": 871.1,
       "Benchmark Close": 7693.41,
       "Ratio": 0.11322677460319937,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-30",
@@ -2642,8 +2642,8 @@
       "Close": 848.7,
       "Benchmark Close": 7613.05,
       "Ratio": 0.11147963037153309,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-30",
@@ -2651,8 +2651,8 @@
       "Close": 882.17,
       "Benchmark Close": 7744.73,
       "Ratio": 0.11390584307006184,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-30",
@@ -2660,8 +2660,8 @@
       "Close": 864.89,
       "Benchmark Close": 7763.92,
       "Ratio": 0.11139862337582046,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-30",
@@ -2669,8 +2669,8 @@
       "Close": 929.89,
       "Benchmark Close": 8018.21,
       "Ratio": 0.11597226812468119,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-30",
@@ -2678,8 +2678,8 @@
       "Close": 1003.08,
       "Benchmark Close": 8290.64,
       "Ratio": 0.12098945316646244,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-30",
@@ -2687,8 +2687,8 @@
       "Close": 925.56,
       "Benchmark Close": 7778.54,
       "Ratio": 0.11898891051534091,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-30",
@@ -2696,8 +2696,8 @@
       "Close": 952.85,
       "Benchmark Close": 8235.49,
       "Ratio": 0.11570046226757608,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-30",
@@ -2705,8 +2705,8 @@
       "Close": 921.47,
       "Benchmark Close": 8442.4,
       "Ratio": 0.10914787264285038,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-30",
@@ -2777,8 +2777,8 @@
       "Close": 1518.42,
       "Benchmark Close": 7437.41,
       "Ratio": 0.2041597814292879,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-35",
@@ -2786,8 +2786,8 @@
       "Close": 1598.13,
       "Benchmark Close": 7624.71,
       "Ratio": 0.209598791298292,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-35",
@@ -2795,8 +2795,8 @@
       "Close": 1623.95,
       "Benchmark Close": 7693.41,
       "Ratio": 0.21108325177002138,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-35",
@@ -2804,8 +2804,8 @@
       "Close": 1680.03,
       "Benchmark Close": 7613.05,
       "Ratio": 0.22067765218933277,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-35",
@@ -2813,8 +2813,8 @@
       "Close": 1833.52,
       "Benchmark Close": 7744.73,
       "Ratio": 0.23674421187052358,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-35",
@@ -2822,8 +2822,8 @@
       "Close": 1805.89,
       "Benchmark Close": 7763.92,
       "Ratio": 0.23260028439242034,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-35",
@@ -2831,8 +2831,8 @@
       "Close": 1802.62,
       "Benchmark Close": 8018.21,
       "Ratio": 0.2248157631191999,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-35",
@@ -2840,8 +2840,8 @@
       "Close": 1864.3,
       "Benchmark Close": 8290.64,
       "Ratio": 0.2248680439628304,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-35",
@@ -2849,8 +2849,8 @@
       "Close": 1710.39,
       "Benchmark Close": 7778.54,
       "Ratio": 0.21988573691206834,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-35",
@@ -2858,8 +2858,8 @@
       "Close": 1700.55,
       "Benchmark Close": 8235.49,
       "Ratio": 0.2064904456201149,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-35",
@@ -2867,8 +2867,8 @@
       "Close": 1739.78,
       "Benchmark Close": 8442.4,
       "Ratio": 0.20607647114564578,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-35",
@@ -2939,8 +2939,8 @@
       "Close": 870.57,
       "Benchmark Close": 7437.41,
       "Ratio": 0.11705284500921692,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-40",
@@ -2948,8 +2948,8 @@
       "Close": 896.53,
       "Benchmark Close": 7624.71,
       "Ratio": 0.11758217689590816,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-40",
@@ -2957,8 +2957,8 @@
       "Close": 896.86,
       "Benchmark Close": 7693.41,
       "Ratio": 0.11657509478891676,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-40",
@@ -2966,8 +2966,8 @@
       "Close": 870.44,
       "Benchmark Close": 7613.05,
       "Ratio": 0.11433525328219309,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-40",
@@ -2975,8 +2975,8 @@
       "Close": 885.58,
       "Benchmark Close": 7744.73,
       "Ratio": 0.11434614247365629,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-40",
@@ -2984,8 +2984,8 @@
       "Close": 911.6,
       "Benchmark Close": 7763.92,
       "Ratio": 0.11741491411554988,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-40",
@@ -2993,8 +2993,8 @@
       "Close": 887.83,
       "Benchmark Close": 8018.21,
       "Ratio": 0.11072670833016347,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-40",
@@ -3002,8 +3002,8 @@
       "Close": 853.79,
       "Benchmark Close": 8290.64,
       "Ratio": 0.1029823994287534,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-40",
@@ -3011,8 +3011,8 @@
       "Close": 822.22,
       "Benchmark Close": 7778.54,
       "Ratio": 0.10570364104317777,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-40",
@@ -3020,8 +3020,8 @@
       "Close": 866.9,
       "Benchmark Close": 8235.49,
       "Ratio": 0.10526392479378884,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-40",
@@ -3029,8 +3029,8 @@
       "Close": 856.67,
       "Benchmark Close": 8442.4,
       "Ratio": 0.10147233014308728,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-40",
@@ -3101,8 +3101,8 @@
       "Close": 5220.69,
       "Benchmark Close": 7437.41,
       "Ratio": 0.7019500067899981,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-45",
@@ -3110,8 +3110,8 @@
       "Close": 5234.57,
       "Benchmark Close": 7624.71,
       "Ratio": 0.68652709414522,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-45",
@@ -3119,8 +3119,8 @@
       "Close": 5612.0,
       "Benchmark Close": 7693.41,
       "Ratio": 0.7294554690312879,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-45",
@@ -3128,8 +3128,8 @@
       "Close": 5960.13,
       "Benchmark Close": 7613.05,
       "Ratio": 0.7828833384780082,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-45",
@@ -3137,8 +3137,8 @@
       "Close": 5700.38,
       "Benchmark Close": 7744.73,
       "Ratio": 0.736033405941847,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-45",
@@ -3146,8 +3146,8 @@
       "Close": 5684.0,
       "Benchmark Close": 7763.92,
       "Ratio": 0.7321044008696638,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-45",
@@ -3155,8 +3155,8 @@
       "Close": 5587.88,
       "Benchmark Close": 8018.21,
       "Ratio": 0.6968986843697035,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-45",
@@ -3164,8 +3164,8 @@
       "Close": 5365.45,
       "Benchmark Close": 8290.64,
       "Ratio": 0.6471695791880965,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-45",
@@ -3173,8 +3173,8 @@
       "Close": 5158.06,
       "Benchmark Close": 7778.54,
       "Ratio": 0.6631141576696913,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-45",
@@ -3182,8 +3182,8 @@
       "Close": 6057.71,
       "Benchmark Close": 8235.49,
       "Ratio": 0.7355615755710954,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-45",
@@ -3191,8 +3191,8 @@
       "Close": 7021.77,
       "Benchmark Close": 8442.4,
       "Ratio": 0.831726760162987,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-45",
@@ -3263,8 +3263,8 @@
       "Close": 386.65,
       "Benchmark Close": 7437.41,
       "Ratio": 0.051987183710458344,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-50",
@@ -3272,8 +3272,8 @@
       "Close": 400.45,
       "Benchmark Close": 7624.71,
       "Ratio": 0.05252003027000371,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-50",
@@ -3281,8 +3281,8 @@
       "Close": 422.6,
       "Benchmark Close": 7693.41,
       "Ratio": 0.05493012851258415,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-50",
@@ -3290,8 +3290,8 @@
       "Close": 429.97,
       "Benchmark Close": 7613.05,
       "Ratio": 0.056478021292386105,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-50",
@@ -3299,8 +3299,8 @@
       "Close": 457.25,
       "Benchmark Close": 7744.73,
       "Ratio": 0.05904014730016412,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-50",
@@ -3308,8 +3308,8 @@
       "Close": 452.39,
       "Benchmark Close": 7763.92,
       "Ratio": 0.05826824593761914,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-50",
@@ -3317,8 +3317,8 @@
       "Close": 478.15,
       "Benchmark Close": 8018.21,
       "Ratio": 0.05963301036016767,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-50",
@@ -3326,8 +3326,8 @@
       "Close": 453.56,
       "Benchmark Close": 8290.64,
       "Ratio": 0.054707477347949014,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-50",
@@ -3335,8 +3335,8 @@
       "Close": 420.28,
       "Benchmark Close": 7778.54,
       "Ratio": 0.05403070499091089,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-50",
@@ -3344,8 +3344,8 @@
       "Close": 497.72,
       "Benchmark Close": 8235.49,
       "Ratio": 0.06043599105821269,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-50",
@@ -3353,8 +3353,8 @@
       "Close": 493.15,
       "Benchmark Close": 8442.4,
       "Ratio": 0.05841348431725576,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-50",
@@ -3425,8 +3425,8 @@
       "Close": 435.08,
       "Benchmark Close": 7437.41,
       "Ratio": 0.05849885914585857,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-55",
@@ -3434,8 +3434,8 @@
       "Close": 426.24,
       "Benchmark Close": 7624.71,
       "Ratio": 0.05590245399497161,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-55",
@@ -3443,8 +3443,8 @@
       "Close": 443.18,
       "Benchmark Close": 7693.41,
       "Ratio": 0.05760514518269532,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-55",
@@ -3452,8 +3452,8 @@
       "Close": 452.13,
       "Benchmark Close": 7613.05,
       "Ratio": 0.059388812630942915,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-55",
@@ -3461,8 +3461,8 @@
       "Close": 458.15,
       "Benchmark Close": 7744.73,
       "Ratio": 0.05915635535389872,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-55",
@@ -3470,8 +3470,8 @@
       "Close": 433.81,
       "Benchmark Close": 7763.92,
       "Ratio": 0.05587512493688755,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-55",
@@ -3479,8 +3479,8 @@
       "Close": 439.54,
       "Benchmark Close": 8018.21,
       "Ratio": 0.054817721162204534,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-55",
@@ -3488,8 +3488,8 @@
       "Close": 482.91,
       "Benchmark Close": 8290.64,
       "Ratio": 0.058247614176951366,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-55",
@@ -3497,8 +3497,8 @@
       "Close": 466.42,
       "Benchmark Close": 7778.54,
       "Ratio": 0.0599624093981647,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-55",
@@ -3506,8 +3506,8 @@
       "Close": 475.96,
       "Benchmark Close": 8235.49,
       "Ratio": 0.05779376819108517,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-55",
@@ -3515,8 +3515,8 @@
       "Close": 449.71,
       "Benchmark Close": 8442.4,
       "Ratio": 0.05326802804889605,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-55",
@@ -3587,8 +3587,8 @@
       "Close": 259.89,
       "Benchmark Close": 7437.41,
       "Ratio": 0.034943616124430414,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-60",
@@ -3596,8 +3596,8 @@
       "Close": 265.17,
       "Benchmark Close": 7624.71,
       "Ratio": 0.03477771613608911,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-60",
@@ -3605,8 +3605,8 @@
       "Close": 264.79,
       "Benchmark Close": 7693.41,
       "Ratio": 0.03441776793385508,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-60",
@@ -3614,8 +3614,8 @@
       "Close": 257.6,
       "Benchmark Close": 7613.05,
       "Ratio": 0.03383663577672549,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-60",
@@ -3623,8 +3623,8 @@
       "Close": 262.34,
       "Benchmark Close": 7744.73,
       "Ratio": 0.03387335646304003,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-60",
@@ -3632,8 +3632,8 @@
       "Close": 255.03,
       "Benchmark Close": 7763.92,
       "Ratio": 0.0328480973528836,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-60",
@@ -3641,8 +3641,8 @@
       "Close": 262.03,
       "Benchmark Close": 8018.21,
       "Ratio": 0.032679363598608666,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-60",
@@ -3650,8 +3650,8 @@
       "Close": 278.35,
       "Benchmark Close": 8290.64,
       "Ratio": 0.03357400634932889,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-60",
@@ -3659,8 +3659,8 @@
       "Close": 259.98,
       "Benchmark Close": 7778.54,
       "Ratio": 0.03342272457299185,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-60",
@@ -3668,8 +3668,8 @@
       "Close": 282.37,
       "Benchmark Close": 8235.49,
       "Ratio": 0.03428697017420943,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-60",
@@ -3677,8 +3677,8 @@
       "Close": 279.06,
       "Benchmark Close": 8442.4,
       "Ratio": 0.03305458163555387,
-      "Ratio MA": NaN,
-      "Mansfield RSC": NaN
+      "Ratio MA": null,
+      "Mansfield RSC": null
     },
     {
       "Ticker": "^SP500-60",
