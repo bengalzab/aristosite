@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aristomethod RSC</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+      :root { color-scheme: dark; }
+      body { font-family: system-ui, sans-serif; max-width: 1200px; margin: 0 auto; padding: 1rem; }
+      h1 { margin-bottom: 0.4rem; }
+      .meta { color: #b6b6b6; margin-bottom: 1rem; }
+      .controls { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 1rem; }
+      select, input { padding: 0.4rem; min-width: 180px; }
+      table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+      th, td { border-bottom: 1px solid #333; padding: 0.45rem; text-align: left; }
+      th { cursor: pointer; }
+      .num { text-align: right; }
+      .small { font-size: 0.9rem; color: #b6b6b6; }
+      .grid { display: grid; grid-template-columns: 2fr 3fr; gap: 1rem; }
+      @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <h1>Mansfield RSC · Sectors</h1>
+    <div id="meta" class="meta">Cargando datos…</div>
+
+    <div class="controls">
+      <label>
+        Ticker
+        <select id="tickerFilter"></select>
+      </label>
+      <label>
+        Buscar ticker
+        <input id="searchFilter" type="text" placeholder="SP500-30" />
+      </label>
+      <label>
+        Últimos meses (histórico)
+        <input id="monthsFilter" type="number" min="3" max="120" value="24" />
+      </label>
+    </div>
+
+    <div class="grid">
+      <div>
+        <h2>Último valor por sector</h2>
+        <table id="latestTable">
+          <thead>
+            <tr>
+              <th data-key="Ticker">Ticker</th>
+              <th data-key="Date">Fecha</th>
+              <th data-key="Mansfield RSC">RSC</th>
+              <th data-key="Close">Close</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div>
+        <h2 id="chartTitle">Histórico</h2>
+        <canvas id="historyChart"></canvas>
+      </div>
+    </div>
+
+    <p class="small">
+      Fuente: Yahoo Finance + caché local generada por GitHub Actions.
+      Esta web es estática y se actualiza con el workflow programado.
+    </p>
+
+    <script>
+      let payload = null;
+      let chart = null;
+      let latestRows = [];
+      let sortState = { key: "Mansfield RSC", asc: false };
+
+      const fmt = (v, d = 6) => (v == null || Number.isNaN(v)) ? "" : Number(v).toFixed(d);
+
+      async function loadData() {
+        const res = await fetch("./data/rsc.json", { cache: "no-store" });
+        payload = await res.json();
+        latestRows = payload.latest || [];
+
+        document.getElementById("meta").textContent =
+          `Benchmark: ${payload.metadata.benchmark} · Calculado: ${payload.metadata.latest_calculated_at_utc ?? "-"} · Generado: ${payload.metadata.generated_at_utc}`;
+
+        buildTickerFilter();
+        renderLatestTable();
+        renderChart(document.getElementById("tickerFilter").value);
+      }
+
+      function buildTickerFilter() {
+        const select = document.getElementById("tickerFilter");
+        const tickers = payload.metadata.tickers || [];
+        select.innerHTML = "";
+        for (const ticker of tickers) {
+          const option = document.createElement("option");
+          option.value = ticker;
+          option.textContent = ticker;
+          select.appendChild(option);
+        }
+        select.onchange = () => renderChart(select.value);
+      }
+
+      function getFilteredRows() {
+        const query = document.getElementById("searchFilter").value.trim().toUpperCase();
+        let rows = [...latestRows];
+        if (query) rows = rows.filter((row) => row.Ticker.toUpperCase().includes(query));
+
+        const { key, asc } = sortState;
+        rows.sort((a, b) => {
+          const av = a[key], bv = b[key];
+          if (typeof av === "number" && typeof bv === "number") return asc ? av - bv : bv - av;
+          return asc ? String(av).localeCompare(String(bv)) : String(bv).localeCompare(String(av));
+        });
+        return rows;
+      }
+
+      function renderLatestTable() {
+        const tbody = document.querySelector("#latestTable tbody");
+        tbody.innerHTML = "";
+        for (const row of getFilteredRows()) {
+          const tr = document.createElement("tr");
+          tr.innerHTML = `
+            <td>${row.Ticker}</td>
+            <td>${row.Date ?? ""}</td>
+            <td class="num">${fmt(row["Mansfield RSC"], 6)}</td>
+            <td class="num">${fmt(row.Close, 3)}</td>
+          `;
+          tr.onclick = () => {
+            document.getElementById("tickerFilter").value = row.Ticker;
+            renderChart(row.Ticker);
+          };
+          tbody.appendChild(tr);
+        }
+      }
+
+      function renderChart(ticker) {
+        const months = Number(document.getElementById("monthsFilter").value || 24);
+        const full = payload.history[ticker] || [];
+        const series = full.slice(Math.max(0, full.length - months));
+
+        const labels = series.map((item) => item.Date);
+        const values = series.map((item) => item["Mansfield RSC"]);
+
+        document.getElementById("chartTitle").textContent = `Histórico RSC · ${ticker}`;
+        if (chart) chart.destroy();
+        chart = new Chart(document.getElementById("historyChart"), {
+          type: "line",
+          data: {
+            labels,
+            datasets: [{
+              label: "Mansfield RSC",
+              data: values,
+              borderColor: "#60a5fa",
+              pointRadius: 2,
+              tension: 0.2,
+            }],
+          },
+          options: {
+            responsive: true,
+            scales: {
+              y: { ticks: { callback: (v) => Number(v).toFixed(2) } },
+            },
+          },
+        });
+      }
+
+      document.getElementById("searchFilter").addEventListener("input", renderLatestTable);
+      document.getElementById("monthsFilter").addEventListener("input", () => {
+        renderChart(document.getElementById("tickerFilter").value);
+      });
+
+      for (const th of document.querySelectorAll("#latestTable th")) {
+        th.addEventListener("click", () => {
+          const key = th.dataset.key;
+          if (sortState.key === key) sortState.asc = !sortState.asc;
+          else sortState = { key, asc: true };
+          renderLatestTable();
+        });
+      }
+
+      loadData().catch((error) => {
+        document.getElementById("meta").textContent = `Error cargando datos: ${error}`;
+      });
+    </script>
+  </body>
+</html>
