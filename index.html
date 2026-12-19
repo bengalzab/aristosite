@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Aristomethod RSC</title>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
     <style>
       :root { color-scheme: dark; }
       body { font-family: system-ui, sans-serif; max-width: 1200px; margin: 0 auto; padding: 1rem; }
@@ -38,7 +39,16 @@
         Últimos meses (histórico)
         <input id="monthsFilter" type="number" min="3" max="120" value="24" />
       </label>
+      <label>
+        Importar histórico CSV
+        <input id="importCsvInput" type="file" accept=".csv,text/csv" />
+      </label>
+      <button id="importCsvButton" type="button">Importar CSV</button>
+      <button id="resetDataButton" type="button">Restaurar datos web</button>
+      <button id="exportCsvButton" type="button">Exportar histórico CSV</button>
     </div>
+
+    <div id="importStatus" class="small"></div>
 
     <div class="grid">
       <div>
@@ -68,23 +78,194 @@
 
     <script>
       let payload = null;
+      let originalPayload = null;
       let chart = null;
       let latestRows = [];
       let sortState = { key: "Mansfield RSC", asc: false };
 
       const fmt = (v, d = 6) => (v == null || Number.isNaN(v)) ? "" : Number(v).toFixed(d);
 
+      function renderMeta() {
+        document.getElementById("meta").textContent =
+          `Benchmark: ${payload.metadata.benchmark} · Calculado: ${payload.metadata.latest_calculated_at_utc ?? "-"} · Generado: ${payload.metadata.generated_at_utc}`;
+      }
+
       async function loadData() {
         const res = await fetch("./data/rsc.json", { cache: "no-store" });
         payload = await res.json();
+        originalPayload = JSON.parse(JSON.stringify(payload));
         latestRows = payload.latest || [];
-
-        document.getElementById("meta").textContent =
-          `Benchmark: ${payload.metadata.benchmark} · Calculado: ${payload.metadata.latest_calculated_at_utc ?? "-"} · Generado: ${payload.metadata.generated_at_utc}`;
+        renderMeta();
 
         buildTickerFilter();
         renderLatestTable();
         renderChart(document.getElementById("tickerFilter").value);
+      }
+
+      function normalizeDate(value) {
+        const raw = String(value ?? "").trim();
+        if (!raw) return "";
+        if (/^\d{4}-\d{2}-\d{2}$/.test(raw)) return raw;
+
+        const slashMatch = raw.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+        if (slashMatch) {
+          const day = slashMatch[1].padStart(2, "0");
+          const month = slashMatch[2].padStart(2, "0");
+          return `${slashMatch[3]}-${month}-${day}`;
+        }
+
+        const parsed = new Date(raw);
+        if (!Number.isNaN(parsed.getTime())) {
+          const year = parsed.getUTCFullYear();
+          const month = String(parsed.getUTCMonth() + 1).padStart(2, "0");
+          const day = String(parsed.getUTCDate()).padStart(2, "0");
+          return `${year}-${month}-${day}`;
+        }
+        return raw;
+      }
+
+      function parseNumber(value) {
+        if (value == null || value === "") return null;
+        const normalized = String(value).trim().replace(",", ".");
+        const parsed = Number(normalized);
+        return Number.isFinite(parsed) ? parsed : null;
+      }
+
+      function rebuildPayloadFromHistoryRows(historyRows) {
+        const grouped = {};
+        for (const row of historyRows) {
+          const ticker = String(row.Ticker ?? "").trim();
+          if (!ticker) continue;
+          if (!grouped[ticker]) grouped[ticker] = [];
+          grouped[ticker].push({
+            Ticker: ticker,
+            Date: normalizeDate(row.Date),
+            Close: parseNumber(row.Close),
+            "Relative Strength Ratio": parseNumber(row["Relative Strength Ratio"]),
+            "Moving Average": parseNumber(row["Moving Average"]),
+            "Mansfield RSC": parseNumber(row["Mansfield RSC"]),
+            "Benchmark Close": parseNumber(row["Benchmark Close"]),
+          });
+        }
+
+        const cleanTickers = Object.keys(grouped).sort();
+        const history = {};
+        const historyAll = [];
+        const latest = [];
+
+        for (const ticker of cleanTickers) {
+          const series = grouped[ticker]
+            .filter((row) => row.Date)
+            .sort((a, b) => String(a.Date).localeCompare(String(b.Date)));
+          if (!series.length) continue;
+
+          history[ticker] = series.map(({ Ticker: _ticker, ...rest }) => rest);
+          historyAll.push(...series);
+
+          const last = series[series.length - 1];
+          latest.push({
+            Ticker: ticker,
+            Date: last.Date,
+            "Mansfield RSC": last["Mansfield RSC"],
+            Close: last.Close,
+            "Relative Strength Ratio": last["Relative Strength Ratio"],
+            "Moving Average": last["Moving Average"],
+            "Benchmark Close": last["Benchmark Close"],
+          });
+        }
+
+        const now = new Date().toISOString();
+        return {
+          metadata: {
+            ...(payload?.metadata || {}),
+            generated_at_utc: now,
+            latest_calculated_at_utc: now,
+            tickers: cleanTickers,
+            imported_csv: true,
+          },
+          latest,
+          history,
+          history_all: historyAll,
+        };
+      }
+
+      function applyPayload(newPayload, importMessage = "") {
+        payload = newPayload;
+        latestRows = payload.latest || [];
+        renderMeta();
+        buildTickerFilter();
+        renderLatestTable();
+        renderChart(document.getElementById("tickerFilter").value || payload.metadata.tickers?.[0]);
+        document.getElementById("importStatus").textContent = importMessage;
+      }
+
+      function csvEscape(value) {
+        const text = value == null ? "" : String(value);
+        return /[",\n]/.test(text) ? `"${text.replaceAll('"', '""')}"` : text;
+      }
+
+      function exportHistoryCsv() {
+        const rows = payload?.history_all || [];
+        if (!rows.length) {
+          document.getElementById("importStatus").textContent = "No hay datos históricos para exportar.";
+          return;
+        }
+
+        const columns = [
+          "Ticker",
+          "Date",
+          "Close",
+          "Relative Strength Ratio",
+          "Moving Average",
+          "Mansfield RSC",
+          "Benchmark Close",
+        ];
+        const lines = [columns.join(",")];
+        for (const row of rows) {
+          lines.push(columns.map((col) => csvEscape(row[col])).join(","));
+        }
+
+        const blob = new Blob([lines.join("\n")], { type: "text/csv;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const anchor = document.createElement("a");
+        anchor.href = url;
+        anchor.download = "mansfield_rsc_history.csv";
+        document.body.appendChild(anchor);
+        anchor.click();
+        anchor.remove();
+        URL.revokeObjectURL(url);
+      }
+
+      function importCsvFile() {
+        const fileInput = document.getElementById("importCsvInput");
+        const file = fileInput.files?.[0];
+        if (!file) {
+          document.getElementById("importStatus").textContent = "Selecciona antes un archivo CSV.";
+          return;
+        }
+
+        Papa.parse(file, {
+          header: true,
+          skipEmptyLines: true,
+          complete: (result) => {
+            const rows = result.data || [];
+            if (!rows.length) {
+              document.getElementById("importStatus").textContent = "CSV vacío o sin filas válidas.";
+              return;
+            }
+            if (!("Ticker" in rows[0] && "Date" in rows[0])) {
+              document.getElementById("importStatus").textContent = "CSV inválido: requiere columnas Ticker y Date.";
+              return;
+            }
+
+            const importedPayload = rebuildPayloadFromHistoryRows(rows);
+            const tickers = importedPayload.metadata.tickers?.length ?? 0;
+            applyPayload(importedPayload, `CSV importado: ${rows.length} filas, ${tickers} tickers.`);
+          },
+          error: (error) => {
+            document.getElementById("importStatus").textContent = `Error importando CSV: ${error.message}`;
+          },
+        });
       }
 
       function buildTickerFilter() {
@@ -134,6 +315,11 @@
       }
 
       function renderChart(ticker) {
+        if (!ticker) {
+          if (chart) chart.destroy();
+          document.getElementById("chartTitle").textContent = "Histórico";
+          return;
+        }
         const months = Number(document.getElementById("monthsFilter").value || 24);
         const full = payload.history[ticker] || [];
         const series = full.slice(Math.max(0, full.length - months));
@@ -167,6 +353,12 @@
       document.getElementById("searchFilter").addEventListener("input", renderLatestTable);
       document.getElementById("monthsFilter").addEventListener("input", () => {
         renderChart(document.getElementById("tickerFilter").value);
+      });
+      document.getElementById("importCsvButton").addEventListener("click", importCsvFile);
+      document.getElementById("exportCsvButton").addEventListener("click", exportHistoryCsv);
+      document.getElementById("resetDataButton").addEventListener("click", () => {
+        if (!originalPayload) return;
+        applyPayload(JSON.parse(JSON.stringify(originalPayload)), "Datos restaurados desde la web publicada.");
       });
 
       for (const th of document.querySelectorAll("#latestTable th")) {
