@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-23T02:42:54.739797+00:00",
-    "latest_calculated_at_utc": "2026-12-23T02:42:54.709959+00:00",
+    "generated_at_utc": "2026-12-23T09:09:56.568295+00:00",
+    "latest_calculated_at_utc": "2026-12-23T09:09:56.537115+00:00",
     "benchmark": "^SP500EW",
     "periods": 12,
     "multiplier": 10.0,
