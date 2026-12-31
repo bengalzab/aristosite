@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-30T22:30:32.102937+00:00",
-    "latest_calculated_at_utc": "2026-12-30T22:30:32.075081+00:00",
+    "generated_at_utc": "2026-12-31T02:59:25.802199+00:00",
+    "latest_calculated_at_utc": "2026-12-31T02:59:25.774698+00:00",
     "benchmark": "^SP500EW",
     "periods": 12,
     "multiplier": 10.0,
@@ -24,134 +24,134 @@
     {
       "Ticker": "^SP500-10",
       "Benchmark": "^SP500EW",
-      "Date": "2026-12-30",
+      "Date": "2026-12-31",
       "Close": 961.8300170898438,
       "Benchmark Close": 8731.1796875,
       "Ratio": 0.1101603736854538,
       "Ratio MA": 0.10786459252813392,
       "Mansfield RSC": 0.2128391813765096,
       "Source": "cache+yahoo-refresh",
-      "Calculated At": "2026-12-30"
+      "Calculated At": "2026-12-31"
     },
     {
       "Ticker": "^SP500-15",
       "Benchmark": "^SP500EW",
-      "Date": "2026-12-30",
+      "Date": "2026-12-31",
       "Close": 622.6500244140625,
       "Benchmark Close": 8731.1796875,
       "Ratio": 0.07131339025189,
       "Ratio MA": 0.07562416751821911,
       "Mansfield RSC": -0.5700264092547636,
       "Source": "cache+yahoo-refresh",
-      "Calculated At": "2026-12-30"
+      "Calculated At": "2026-12-31"
     },
     {
       "Ticker": "^SP500-20",
       "Benchmark": "^SP500EW",
-      "Date": "2026-12-30",
+      "Date": "2026-12-31",
       "Close": 1422.43994140625,
       "Benchmark Close": 8731.1796875,
       "Ratio": 0.1629149773933398,
       "Ratio MA": 0.17153821408923944,
       "Mansfield RSC": -0.5027006222306585,
       "Source": "cache+yahoo-refresh",
-      "Calculated At": "2026-12-30"
+      "Calculated At": "2026-12-31"
     },
     {
       "Ticker": "^SP500-25",
       "Benchmark": "^SP500EW",
-      "Date": "2026-12-30",
+      "Date": "2026-12-31",
       "Close": 1963.949951171875,
       "Benchmark Close": 8731.1796875,
       "Ratio": 0.22493523458045028,
       "Ratio MA": 0.22514010975700335,
       "Mansfield RSC": -0.009099896805335739,
       "Source": "cache+yahoo-refresh",
-      "Calculated At": "2026-12-30"
+      "Calculated At": "2026-12-31"
     },
     {
       "Ticker": "^SP500-30",
       "Benchmark": "^SP500EW",
-      "Date": "2026-12-30",
+      "Date": "2026-12-31",
       "Close": 1002.3800048828125,
       "Benchmark Close": 8731.1796875,
       "Ratio": 0.11480464733967972,
       "Ratio MA": 0.11272707019201254,
       "Mansfield RSC": 0.1843015297149453,
       "Source": "cache+yahoo-refresh",
-      "Calculated At": "2026-12-30"
+      "Calculated At": "2026-12-31"
     },
     {
       "Ticker": "^SP500-35",
       "Benchmark": "^SP500EW",
-      "Date": "2026-12-30",
+      "Date": "2026-12-31",
       "Close": 2109.169921875,
       "Benchmark Close": 8731.1796875,
       "Ratio": 0.24156757704741716,
       "Ratio MA": 0.2248894473156596,
       "Mansfield RSC": 0.7416145991211298,
       "Source": "cache+yahoo-refresh",
-      "Calculated At": "2026-12-30"
+      "Calculated At": "2026-12-31"
     },
     {
       "Ticker": "^SP500-40",
       "Benchmark": "^SP500EW",
-      "Date": "2026-12-30",
+      "Date": "2026-12-31",
       "Close": 923.75,
       "Benchmark Close": 8731.1796875,
       "Ratio": 0.1057989908651734,
       "Ratio MA": 0.10592855754059877,
       "Mansfield RSC": -0.012231515129969006,
       "Source": "cache+yahoo-refresh",
-      "Calculated At": "2026-12-30"
+      "Calculated At": "2026-12-31"
     },
     {
       "Ticker": "^SP500-45",
       "Benchmark": "^SP500EW",
-      "Date": "2026-12-30",
+      "Date": "2026-12-31",
       "Close": 6144.2001953125,
       "Benchmark Close": 8731.1796875,
       "Ratio": 0.7037079083492978,
       "Ratio MA": 0.7436930192543034,
       "Mansfield RSC": -0.5376561278617153,
       "Source": "cache+yahoo-refresh",
-      "Calculated At": "2026-12-30"
+      "Calculated At": "2026-12-31"
     },
     {
       "Ticker": "^SP500-50",
       "Benchmark": "^SP500EW",
-      "Date": "2026-12-30",
+      "Date": "2026-12-31",
       "Close": 429.07000732421875,
       "Benchmark Close": 8731.1796875,
       "Ratio": 0.04914227202751275,
       "Ratio MA": 0.0534291799519315,
       "Mansfield RSC": -0.8023533073641675,
       "Source": "cache+yahoo-refresh",
-      "Calculated At": "2026-12-30"
+      "Calculated At": "2026-12-31"
     },
     {
       "Ticker": "^SP500-55",
       "Benchmark": "^SP500EW",
-      "Date": "2026-12-30",
+      "Date": "2026-12-31",
       "Close": 437.6000061035156,
       "Benchmark Close": 8731.1796875,
       "Ratio": 0.05011923036356771,
       "Ratio MA": 0.052905889969678994,
       "Mansfield RSC": -0.5267201076682293,
       "Source": "cache+yahoo-refresh",
-      "Calculated At": "2026-12-30"
+      "Calculated At": "2026-12-31"
     },
     {
       "Ticker": "^SP500-60",
       "Benchmark": "^SP500EW",
-      "Date": "2026-12-30",
+      "Date": "2026-12-31",
       "Close": 284.260009765625,
       "Benchmark Close": 8731.1796875,
       "Ratio": 0.03255688462952905,
       "Ratio MA": 0.03252730889540762,
       "Mansfield RSC": 0.009092585622907379,
       "Source": "cache+yahoo-refresh",
-      "Calculated At": "2026-12-30"
+      "Calculated At": "2026-12-31"
     }
   ],
   "history": {
@@ -311,7 +311,7 @@
       },
       {
         "Ticker": "^SP500-10",
-        "Date": "2026-12-30",
+        "Date": "2026-12-31",
         "Close": 961.8300170898438,
         "Benchmark Close": 8731.1796875,
         "Ratio": 0.1101603736854538,
@@ -475,7 +475,7 @@
       },
       {
         "Ticker": "^SP500-15",
-        "Date": "2026-12-30",
+        "Date": "2026-12-31",
         "Close": 622.6500244140625,
         "Benchmark Close": 8731.1796875,
         "Ratio": 0.07131339025189,
@@ -639,7 +639,7 @@
       },
       {
         "Ticker": "^SP500-20",
-        "Date": "2026-12-30",
+        "Date": "2026-12-31",
         "Close": 1422.43994140625,
         "Benchmark Close": 8731.1796875,
         "Ratio": 0.1629149773933398,
@@ -803,7 +803,7 @@
       },
       {
         "Ticker": "^SP500-25",
-        "Date": "2026-12-30",
+        "Date": "2026-12-31",
         "Close": 1963.949951171875,
         "Benchmark Close": 8731.1796875,
         "Ratio": 0.22493523458045028,
@@ -967,7 +967,7 @@
       },
       {
         "Ticker": "^SP500-30",
-        "Date": "2026-12-30",
+        "Date": "2026-12-31",
         "Close": 1002.3800048828125,
         "Benchmark Close": 8731.1796875,
         "Ratio": 0.11480464733967972,
@@ -1131,7 +1131,7 @@
       },
       {
         "Ticker": "^SP500-35",
-        "Date": "2026-12-30",
+        "Date": "2026-12-31",
         "Close": 2109.169921875,
         "Benchmark Close": 8731.1796875,
         "Ratio": 0.24156757704741716,
@@ -1295,7 +1295,7 @@
       },
       {
         "Ticker": "^SP500-40",
-        "Date": "2026-12-30",
+        "Date": "2026-12-31",
         "Close": 923.75,
         "Benchmark Close": 8731.1796875,
         "Ratio": 0.1057989908651734,
@@ -1459,7 +1459,7 @@
       },
       {
         "Ticker": "^SP500-45",
-        "Date": "2026-12-30",
+        "Date": "2026-12-31",
         "Close": 6144.2001953125,
         "Benchmark Close": 8731.1796875,
         "Ratio": 0.7037079083492978,
@@ -1623,7 +1623,7 @@
       },
       {
         "Ticker": "^SP500-50",
-        "Date": "2026-12-30",
+        "Date": "2026-12-31",
         "Close": 429.07000732421875,
         "Benchmark Close": 8731.1796875,
         "Ratio": 0.04914227202751275,
@@ -1787,7 +1787,7 @@
       },
       {
         "Ticker": "^SP500-55",
-        "Date": "2026-12-30",
+        "Date": "2026-12-31",
         "Close": 437.6000061035156,
         "Benchmark Close": 8731.1796875,
         "Ratio": 0.05011923036356771,
@@ -1951,7 +1951,7 @@
       },
       {
         "Ticker": "^SP500-60",
-        "Date": "2026-12-30",
+        "Date": "2026-12-31",
         "Close": 284.260009765625,
         "Benchmark Close": 8731.1796875,
         "Ratio": 0.03255688462952905,
@@ -2116,7 +2116,7 @@
     },
     {
       "Ticker": "^SP500-10",
-      "Date": "2026-12-30",
+      "Date": "2026-12-31",
       "Close": 961.8300170898438,
       "Benchmark Close": 8731.1796875,
       "Ratio": 0.1101603736854538,
@@ -2278,7 +2278,7 @@
     },
     {
       "Ticker": "^SP500-15",
-      "Date": "2026-12-30",
+      "Date": "2026-12-31",
       "Close": 622.6500244140625,
       "Benchmark Close": 8731.1796875,
       "Ratio": 0.07131339025189,
@@ -2440,7 +2440,7 @@
     },
     {
       "Ticker": "^SP500-20",
-      "Date": "2026-12-30",
+      "Date": "2026-12-31",
       "Close": 1422.43994140625,
       "Benchmark Close": 8731.1796875,
       "Ratio": 0.1629149773933398,
@@ -2602,7 +2602,7 @@
     },
     {
       "Ticker": "^SP500-25",
-      "Date": "2026-12-30",
+      "Date": "2026-12-31",
       "Close": 1963.949951171875,
       "Benchmark Close": 8731.1796875,
       "Ratio": 0.22493523458045028,
@@ -2764,7 +2764,7 @@
     },
     {
       "Ticker": "^SP500-30",
-      "Date": "2026-12-30",
+      "Date": "2026-12-31",
       "Close": 1002.3800048828125,
       "Benchmark Close": 8731.1796875,
       "Ratio": 0.11480464733967972,
@@ -2926,7 +2926,7 @@
     },
     {
       "Ticker": "^SP500-35",
-      "Date": "2026-12-30",
+      "Date": "2026-12-31",
       "Close": 2109.169921875,
       "Benchmark Close": 8731.1796875,
       "Ratio": 0.24156757704741716,
@@ -3088,7 +3088,7 @@
     },
     {
       "Ticker": "^SP500-40",
-      "Date": "2026-12-30",
+      "Date": "2026-12-31",
       "Close": 923.75,
       "Benchmark Close": 8731.1796875,
       "Ratio": 0.1057989908651734,
@@ -3250,7 +3250,7 @@
     },
     {
       "Ticker": "^SP500-45",
-      "Date": "2026-12-30",
+      "Date": "2026-12-31",
       "Close": 6144.2001953125,
       "Benchmark Close": 8731.1796875,
       "Ratio": 0.7037079083492978,
@@ -3412,7 +3412,7 @@
     },
     {
       "Ticker": "^SP500-50",
-      "Date": "2026-12-30",
+      "Date": "2026-12-31",
       "Close": 429.07000732421875,
       "Benchmark Close": 8731.1796875,
       "Ratio": 0.04914227202751275,
@@ -3574,7 +3574,7 @@
     },
     {
       "Ticker": "^SP500-55",
-      "Date": "2026-12-30",
+      "Date": "2026-12-31",
       "Close": 437.6000061035156,
       "Benchmark Close": 8731.1796875,
       "Ratio": 0.05011923036356771,
@@ -3736,7 +3736,7 @@
     },
     {
       "Ticker": "^SP500-60",
-      "Date": "2026-12-30",
+      "Date": "2026-12-31",
       "Close": 284.260009765625,
       "Benchmark Close": 8731.1796875,
       "Ratio": 0.03255688462952905,
