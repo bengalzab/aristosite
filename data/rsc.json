@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-31T23:36:12.437178+00:00",
-    "latest_calculated_at_utc": "2026-12-31T23:36:12.414269+00:00",
+    "generated_at_utc": "2027-01-01T12:47:49.906518+00:00",
+    "latest_calculated_at_utc": "2027-01-01T12:47:49.878908+00:00",
     "benchmark": "^SP500EW",
     "periods": 12,
     "multiplier": 10.0,
@@ -31,7 +31,7 @@
       "Ratio MA": 0.10797902496099172,
       "Mansfield RSC": 0.32918781402588637,
       "Source": "cache+yahoo-refresh",
-      "Calculated At": "2026-12-31"
+      "Calculated At": "2027-01-01"
     },
     {
       "Ticker": "^SP500-15",
@@ -43,7 +43,7 @@
       "Ratio MA": 0.07567289092665362,
       "Mansfield RSC": -0.49883382639739016,
       "Source": "cache+yahoo-refresh",
-      "Calculated At": "2026-12-31"
+      "Calculated At": "2027-01-01"
     },
     {
       "Ticker": "^SP500-20",
@@ -55,7 +55,7 @@
       "Ratio MA": 0.1714616385644032,
       "Mansfield RSC": -0.5520516162303712,
       "Source": "cache+yahoo-refresh",
-      "Calculated At": "2026-12-31"
+      "Calculated At": "2027-01-01"
     },
     {
       "Ticker": "^SP500-25",
@@ -67,7 +67,7 @@
       "Ratio MA": 0.2251954980190921,
       "Mansfield RSC": 0.01795753955921464,
       "Source": "cache+yahoo-refresh",
-      "Calculated At": "2026-12-31"
+      "Calculated At": "2027-01-01"
     },
     {
       "Ticker": "^SP500-30",
@@ -79,7 +79,7 @@
       "Ratio MA": 0.11278258881469054,
       "Mansfield RSC": 0.23835966396746677,
       "Source": "cache+yahoo-refresh",
-      "Calculated At": "2026-12-31"
+      "Calculated At": "2027-01-01"
     },
     {
       "Ticker": "^SP500-35",
@@ -91,7 +91,7 @@
       "Ratio MA": 0.22497152563775732,
       "Mansfield RSC": 0.7814762879432458,
       "Source": "cache+yahoo-refresh",
-      "Calculated At": "2026-12-31"
+      "Calculated At": "2027-01-01"
     },
     {
       "Ticker": "^SP500-40",
@@ -103,7 +103,7 @@
       "Ratio MA": 0.10592361932945461,
       "Mansfield RSC": -0.017360339381816692,
       "Source": "cache+yahoo-refresh",
-      "Calculated At": "2026-12-31"
+      "Calculated At": "2027-01-01"
     },
     {
       "Ticker": "^SP500-45",
@@ -115,7 +115,7 @@
       "Ratio MA": 0.7434803002782129,
       "Mansfield RSC": -0.5692823283436532,
       "Source": "cache+yahoo-refresh",
-      "Calculated At": "2026-12-31"
+      "Calculated At": "2027-01-01"
     },
     {
       "Ticker": "^SP500-50",
@@ -127,7 +127,7 @@
       "Ratio MA": 0.05345413832455537,
       "Mansfield RSC": -0.7506183714335479,
       "Source": "cache+yahoo-refresh",
-      "Calculated At": "2026-12-31"
+      "Calculated At": "2027-01-01"
     },
     {
       "Ticker": "^SP500-55",
@@ -139,7 +139,7 @@
       "Ratio MA": 0.052905018982873135,
       "Mansfield RSC": -0.5285397330413977,
       "Source": "cache+yahoo-refresh",
-      "Calculated At": "2026-12-31"
+      "Calculated At": "2027-01-01"
     },
     {
       "Ticker": "^SP500-60",
@@ -151,7 +151,7 @@
       "Ratio MA": 0.03251289827284367,
       "Mansfield RSC": -0.039658449701993614,
       "Source": "cache+yahoo-refresh",
-      "Calculated At": "2026-12-31"
+      "Calculated At": "2027-01-01"
     }
   ],
   "history": {
